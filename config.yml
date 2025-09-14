@@ -1,0 +1,19 @@
+---
+logging:
+  level: INFO
+  loggers:
+    dev.atishay: DEBUG
+
+swagger:
+  resourcePackage: dev.atishay.resources
+  title: Attendance System API
+  version: 1.0.0
+  description: API for managing the attendance system
+
+server:
+  applicationConnectors:
+    - type: http
+      port: 8080
+  adminConnectors:
+    - type: http
+      port: 8081
